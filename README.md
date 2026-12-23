@@ -23,10 +23,6 @@ Provide a public GitHub repository URL. RepoMind retrieves and processes the rep
 **AI:** Google Gemini (embeddings and language model)  
 **Database:** Neon (PostgreSQL)
 
-## Project status
-
-RepoMind AI is under active development. Some analysis results depend on the repository's supported languages and the quality of the available source code.
-
 ---
 
 Built to make unfamiliar codebases easier to understand.
