@@ -1,0 +1,199 @@
+{
+  "nav": {
+    "home": "ホーム",
+    "howItWorks": "仕組み",
+    "features": "機能",
+    "cta": "リポジトリを解析",
+    "openMenu": "ナビゲーションメニューを開く",
+    "closeMenu": "ナビゲーションメニューを閉じる",
+    "languageLabel": "言語を切り替え"
+  },
+  "hero": {
+    "eyebrow": "コードベース解析を、再設計する",
+    "titleLine1": "あらゆるコードベースを、",
+    "titleLine2": "本質から理解する。",
+    "subtitle": "リポジトリの構造を探索し、依存関係を可視化し、根拠あるAIの洞察でコードに関する質問に答えます。",
+    "inputLabel": "GitHub リポジトリ URL",
+    "inputPlaceholder": "https://github.com/owner/repository",
+    "cta": "リポジトリを解析",
+    "indexing": "リポジトリをインデックス中…",
+    "indexingHint": "ファイルの取り込み・シンボル解析・埋め込み生成・依存グラフ構築を行っています。大規模リポジトリでは少し時間がかかる場合があります。",
+    "note": "アカウント不要。公開 GitHub リポジトリからすぐに始められます。",
+    "validationError": "有効な公開 GitHub リポジトリ URL を入力してください（例: https://github.com/owner/repository）。",
+    "retryAfter": "{{seconds}} 秒後に再試行してください。",
+    "visualLabel": "ファイル・シンボル・依存関係ネットワークを表す抽象的なドットビジュアライゼーション"
+  },
+  "howItWorks": {
+    "eyebrow": "ワークフロー",
+    "title": "リポジトリから根拠ある理解へ",
+    "subtitle": "取り込み・構文解析・検索・引用付き回答を分離した、構造化パイプライン。",
+    "steps": {
+      "ingest": {
+        "number": "01",
+        "title": "取り込み",
+        "description": "公開 GitHub リポジトリを接続します。"
+      },
+      "understand": {
+        "number": "02",
+        "title": "構造理解",
+        "description": "コード構造とシンボルを解析します。"
+      },
+      "retrieve": {
+        "number": "03",
+        "title": "検索",
+        "description": "セマンティック検索で関連コードを取得します。"
+      },
+      "explain": {
+        "number": "04",
+        "title": "解説",
+        "description": "ソース引用付きの根拠ある回答を得ます。"
+      }
+    }
+  },
+  "features": {
+    "eyebrow": "機能一覧",
+    "title": "実務のコードベースに根ざした設計",
+    "subtitle": "取り込み・構文解析・ベクトル検索・依存関係推論まで、実装済みのバックエンド機能のみを掲載しています。",
+    "items": {
+      "semanticSearch": {
+        "title": "セマンティックコード検索",
+        "description": "埋め込みベクトルとメタデータフィルタを用いて、言語を問わず関連実装を検索します。"
+      },
+      "groundedQa": {
+        "title": "根拠付きリポジトリ Q&A",
+        "description": "取得したリポジトリの根拠のみに基づいて、自然言語の質問に回答します。"
+      },
+      "dependencyIntelligence": {
+        "title": "依存関係インテリジェンス",
+        "description": "コミット単位で内部インポート、参照元、外部モジュールの関係を追跡します。"
+      },
+      "symbolAware": {
+        "title": "シンボル認識検索",
+        "description": "関数・クラス・メソッドなどの抽出済みシンボル情報と意味検索を組み合わせます。"
+      },
+      "contextExpansion": {
+        "title": "コンテキスト拡張",
+        "description": "上限を守りながら、親クラス・周辺行・関連ファイルで検索結果を補完します。"
+      },
+      "sourceCitations": {
+        "title": "ソースレベル引用",
+        "description": "すべての回答に、正確なファイルパス・シンボル名・行範囲を紐付けます。"
+      }
+    }
+  },
+  "footer": {
+    "tagline": "開発者のための AI コードベース・インテリジェンス。",
+    "github": "GitHub",
+    "githubPlaceholder": "GitHub URL 未設定",
+    "copyright": "© {{year}} RepoMind AI. 独立開発プロトタイプ。"
+  },
+  "workspace": {
+    "backHome": "別のリポジトリを解析",
+    "viewOnGitHub": "GitHub で見る",
+    "statusIndexed": "インデックス済",
+    "statusReplaced": "再インデックス済",
+    "commitLabel": "コミット",
+    "lastIndexed": "最終更新",
+    "loadingSnapshots": "スナップショットを読み込み中…",
+    "noSnapshotsTitle": "スナップショットが見つかりません",
+    "noSnapshotsBody": "{{repo}} のインデックス済みスナップショットは見つかりませんでした。トップページから URL を送信してインデックスを作成してください。",
+    "tabs": {
+      "overview": "概要",
+      "search": "コード検索",
+      "ask": "リポジトリ Q&A",
+      "dependencies": "依存関係"
+    },
+    "overview": {
+      "glanceTitle": "リポジトリ概要",
+      "glanceSubtitle": "インデックス済み依存グラフとスナップショットから抽出した構造情報。",
+      "loadingStructure": "リポジトリ構造を読み込み中…",
+      "directoriesTitle": "主要ディレクトリ",
+      "dirStats": "{{files}} ファイル · 内部 {{internal}}",
+      "centralModulesTitle": "アーキテクチャ・主要モジュール",
+      "viewAllDependencies": "すべての依存関係を見る",
+      "moduleRelations": "被参照 {{incoming}} · 参照 {{outgoing}}",
+      "externalTitle": "外部ライブラリ・インポート",
+      "capabilitiesTitle": "利用可能なコードインテリジェンス",
+      "languageBreakdownNote": "依存エッジを持たないファイルを含む全ファイル・言語内訳は現在のスナップショット API では取得できません。",
+      "noDependencyData": "このスナップショットには依存エッジが記録されていません。",
+      "noInternalModules": "このスナップショットではファイル間の内部インポートが検出されませんでした。",
+      "noExternalPackages": "このスナップショットでは外部パッケージのインポートが記録されていません。",
+      "insightsTitle": "根拠付きリポジトリ要約",
+      "insightsSubtitle": "根拠ベース RAG パイプラインを用いて、引用付きのアーキテクチャ要約を生成します。",
+      "generateInsightsButton": "要約を生成",
+      "generatingInsights": "生成中…",
+      "snapshotDetailsTitle": "スナップショット詳細",
+      "filesAnalyzed": "解析・関連ファイル数",
+      "chunksIndexed": "チャンク数",
+      "dependenciesIndexed": "依存エッジ数",
+      "referencesIndexed": "シンボル参照数",
+      "embeddingModel": "埋め込みモデル",
+      "treeSha": "ツリー SHA",
+      "commitSha": "コミット SHA",
+      "indexedAt": "インデックス日時"
+    },
+    "search": {
+      "title": "セマンティックコード検索",
+      "subtitle": "選択中のリポジトリとコミットに限定してチャンクを検索します。",
+      "queryPlaceholder": "関数・クラス・挙動・ファイル名で検索…",
+      "submit": "検索",
+      "searching": "検索中…",
+      "topK": "件数",
+      "language": "言語",
+      "languagePlaceholder": "例: python",
+      "symbolName": "シンボル",
+      "symbolPlaceholder": "例: Session",
+      "filePath": "ファイルパス",
+      "filePathPlaceholder": "例: src/requests/sessions.py",
+      "expandDependencies": "依存関係を展開",
+      "symbolAware": "シンボル認識",
+      "expandContext": "コンテキスト拡張",
+      "maxHops": "最大ホップ",
+      "searchedCount": "{{count}} チャンクを検索",
+      "expandedCount": "{{count}} 件を拡張",
+      "matchedSymbols": "一致シンボル",
+      "noResults": "一致するコードチャンクは見つかりませんでした。",
+      "emptyPrompt": "検索クエリを入力してください。",
+      "score": "スコア",
+      "lines": "{{start}}–{{end}} 行",
+      "openSource": "GitHub で開く"
+    },
+    "ask": {
+      "title": "リポジトリ Q&A",
+      "subtitle": "取得したコードの根拠のみに基づき、引用付きで回答します。",
+      "placeholder": "認証はどのように実装されていますか？リクエストはどこで処理されますか？",
+      "submit": "質問する",
+      "thinking": "根拠を取得して回答を生成中…",
+      "topK": "根拠件数",
+      "expandDependencies": "依存関係を展開",
+      "symbolAware": "シンボル認識",
+      "expandContext": "コンテキスト拡張",
+      "maxHops": "最大ホップ",
+      "answerHeading": "回答",
+      "citationsHeading": "根拠・引用ソース",
+      "groundedBadge": "根拠あり",
+      "insufficientBadge": "根拠不足",
+      "chunksUsed": "{{count}} 件のチャンクを使用",
+      "emptyPrompt": "選択中のスナップショットについて自然言語で質問してください。",
+      "noCitations": "引用ソースは返されませんでした。",
+      "openSource": "GitHub で開く"
+    },
+    "dependencies": {
+      "title": "依存グラフエッジ",
+      "subtitle": "このコミットで抽出・永続化されたインポート関係。",
+      "loading": "依存関係を読み込み中…",
+      "total": "合計",
+      "internal": "内部",
+      "external": "外部",
+      "unresolved": "未解決",
+      "filterAll": "すべて",
+      "filterPlaceholder": "ファイルパスまたはモジュールで絞り込み…",
+      "colSource": "参照元ファイル",
+      "colModule": "モジュール / インポート",
+      "colTarget": "解決先ファイル",
+      "colType": "種別",
+      "colLine": "行",
+      "empty": "このスナップショットには依存エッジが記録されていません。"
+    }
+  }
+}

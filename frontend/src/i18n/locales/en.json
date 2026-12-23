@@ -1,0 +1,199 @@
+{
+  "nav": {
+    "home": "Home",
+    "howItWorks": "How it works",
+    "features": "Features",
+    "cta": "Analyze Repository",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "languageLabel": "Switch language"
+  },
+  "hero": {
+    "eyebrow": "CODEBASE INTELLIGENCE, REIMAGINED",
+    "titleLine1": "Understand any codebase.",
+    "titleLine2": "Beyond the surface.",
+    "subtitle": "Explore repository architecture, discover dependencies, and ask questions about code with grounded AI-powered insights.",
+    "inputLabel": "GitHub repository URL",
+    "inputPlaceholder": "https://github.com/owner/repository",
+    "cta": "Analyze Repository",
+    "indexing": "Indexing repository…",
+    "indexingHint": "Ingesting files, parsing symbols, generating embeddings, and building the dependency graph. This may take a moment for larger repositories.",
+    "note": "No account required. Start with a public GitHub repository.",
+    "validationError": "Please enter a valid public GitHub repository URL (e.g. https://github.com/owner/repository).",
+    "retryAfter": "Retry after {{seconds}}s.",
+    "visualLabel": "Abstract dependency network visualization representing files, symbols, and imports"
+  },
+  "howItWorks": {
+    "eyebrow": "WORKFLOW",
+    "title": "From raw repository to grounded understanding",
+    "subtitle": "A structured pipeline that separates ingestion, syntax analysis, retrieval, and cited explanation.",
+    "steps": {
+      "ingest": {
+        "number": "01",
+        "title": "Ingest",
+        "description": "Connect a public GitHub repository."
+      },
+      "understand": {
+        "number": "02",
+        "title": "Understand",
+        "description": "Analyze code structure and symbols."
+      },
+      "retrieve": {
+        "number": "03",
+        "title": "Retrieve",
+        "description": "Search relevant code using semantic retrieval."
+      },
+      "explain": {
+        "number": "04",
+        "title": "Explain",
+        "description": "Receive grounded answers with source citations."
+      }
+    }
+  },
+  "features": {
+    "eyebrow": "CAPABILITIES",
+    "title": "Engineered for real software context",
+    "subtitle": "Every capability reflects the implemented RepoMind AI backend across ingestion, parsing, vector search, and dependency reasoning.",
+    "items": {
+      "semanticSearch": {
+        "title": "Semantic Code Search",
+        "description": "Locate relevant implementations across languages using vector embeddings and metadata filters."
+      },
+      "groundedQa": {
+        "title": "Grounded Repository Q&A",
+        "description": "Ask natural-language questions answered strictly from retrieved repository evidence."
+      },
+      "dependencyIntelligence": {
+        "title": "Dependency Intelligence",
+        "description": "Trace internal imports, dependent callers, and external module relationships per commit."
+      },
+      "symbolAware": {
+        "title": "Symbol-Aware Retrieval",
+        "description": "Combine semantic similarity with extracted functions, classes, methods, and symbol identifiers."
+      },
+      "contextExpansion": {
+        "title": "Context Expansion",
+        "description": "Enrich matched snippets with parent containers, neighboring lines, and connected files within strict limits."
+      },
+      "sourceCitations": {
+        "title": "Source-Level Citations",
+        "description": "Every answer links back to exact file paths, symbol names, and 1-based line ranges."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "AI-powered codebase intelligence for developers.",
+    "github": "GitHub",
+    "githubPlaceholder": "GitHub URL not configured",
+    "copyright": "© {{year}} RepoMind AI. Independent prototype."
+  },
+  "workspace": {
+    "backHome": "Analyze another repository",
+    "viewOnGitHub": "View on GitHub",
+    "statusIndexed": "Indexed",
+    "statusReplaced": "Re-indexed",
+    "commitLabel": "Commit",
+    "lastIndexed": "Last indexed",
+    "loadingSnapshots": "Loading repository snapshots…",
+    "noSnapshotsTitle": "Snapshot not found",
+    "noSnapshotsBody": "No indexed snapshot was found for {{repo}}. Submit the repository URL on the homepage to index it first.",
+    "tabs": {
+      "overview": "Overview",
+      "search": "Code Search",
+      "ask": "Ask Repository",
+      "dependencies": "Dependencies"
+    },
+    "overview": {
+      "glanceTitle": "Repository at a Glance",
+      "glanceSubtitle": "Derived from the indexed dependency graph and persisted repository snapshot.",
+      "loadingStructure": "Loading repository structure…",
+      "directoriesTitle": "Key Directories",
+      "dirStats": "{{files}} files · {{internal}} internal",
+      "centralModulesTitle": "Architecture & Connected Modules",
+      "viewAllDependencies": "View all edges",
+      "moduleRelations": "{{incoming}} in · {{outgoing}} out",
+      "externalTitle": "External Libraries & Imports",
+      "capabilitiesTitle": "Available Code Intelligence",
+      "languageBreakdownNote": "Full file-tree and language breakdown across non-dependency files is not exposed by the snapshot API yet.",
+      "noDependencyData": "No dependency edges were recorded for this snapshot.",
+      "noInternalModules": "No internal cross-file imports were detected in this snapshot.",
+      "noExternalPackages": "No external package imports were recorded in this snapshot.",
+      "insightsTitle": "Grounded Repository Insights",
+      "insightsSubtitle": "Generate a cited architectural summary using the grounded RAG pipeline.",
+      "generateInsightsButton": "Generate Summary",
+      "generatingInsights": "Generating…",
+      "snapshotDetailsTitle": "Snapshot Details",
+      "filesAnalyzed": "Files with edges / analyzed",
+      "chunksIndexed": "Chunks indexed",
+      "dependenciesIndexed": "Dependencies indexed",
+      "referencesIndexed": "Symbol references",
+      "embeddingModel": "Embedding model",
+      "treeSha": "Tree SHA",
+      "commitSha": "Commit SHA",
+      "indexedAt": "Indexed at"
+    },
+    "search": {
+      "title": "Semantic Code Search",
+      "subtitle": "Search indexed chunks scoped strictly to the selected repository and commit.",
+      "queryPlaceholder": "Search functions, classes, behavior, or files…",
+      "submit": "Search",
+      "searching": "Searching…",
+      "topK": "Results",
+      "language": "Language",
+      "languagePlaceholder": "e.g. python",
+      "symbolName": "Symbol",
+      "symbolPlaceholder": "e.g. Session",
+      "filePath": "File path",
+      "filePathPlaceholder": "e.g. src/requests/sessions.py",
+      "expandDependencies": "Expand dependencies",
+      "symbolAware": "Symbol-aware",
+      "expandContext": "Expand context",
+      "maxHops": "Max hops",
+      "searchedCount": "Searched {{count}} chunks",
+      "expandedCount": "{{count}} expanded",
+      "matchedSymbols": "Matched symbols",
+      "noResults": "No matching code chunks were found.",
+      "emptyPrompt": "Enter a query to search this repository snapshot.",
+      "score": "Score",
+      "lines": "Lines {{start}}–{{end}}",
+      "openSource": "Open on GitHub"
+    },
+    "ask": {
+      "title": "Ask Repository",
+      "subtitle": "Ask questions grounded strictly in retrieved repository evidence with source citations.",
+      "placeholder": "How does authentication work, or how are requests dispatched?",
+      "submit": "Ask",
+      "thinking": "Retrieving evidence & generating answer…",
+      "topK": "Evidence chunks",
+      "expandDependencies": "Expand dependencies",
+      "symbolAware": "Symbol-aware",
+      "expandContext": "Expand context",
+      "maxHops": "Max hops",
+      "answerHeading": "Answer",
+      "citationsHeading": "Supporting Evidence & Citations",
+      "groundedBadge": "Grounded",
+      "insufficientBadge": "Insufficient evidence",
+      "chunksUsed": "{{count}} chunk(s) used",
+      "emptyPrompt": "Ask a natural-language question about the selected repository snapshot.",
+      "noCitations": "No supporting citations were returned.",
+      "openSource": "Open on GitHub"
+    },
+    "dependencies": {
+      "title": "Dependency Graph Edges",
+      "subtitle": "Persisted import relationships extracted for this repository commit snapshot.",
+      "loading": "Loading dependency edges…",
+      "total": "Total edges",
+      "internal": "Internal",
+      "external": "External",
+      "unresolved": "Unresolved",
+      "filterAll": "All",
+      "filterPlaceholder": "Filter by file path or module…",
+      "colSource": "Source file",
+      "colModule": "Module / Import",
+      "colTarget": "Resolved target",
+      "colType": "Type",
+      "colLine": "Line",
+      "empty": "No dependency edges were recorded for this snapshot."
+    }
+  }
+}

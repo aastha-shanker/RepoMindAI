@@ -1,0 +1,39 @@
+# Python virtual environments
+backend/venv/
+.venv/
+venv/
+
+# Python caches and generated files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local SQLite knowledge databases
+*.db
+*.db-wal
+*.db-shm
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+coverage/
+
+# IDE and operating-system files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
