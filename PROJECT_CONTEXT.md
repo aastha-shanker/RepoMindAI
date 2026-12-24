@@ -574,26 +574,8 @@ Also create small local fixtures for binary files, secrets, oversized files, unk
 - Do not silently present incomplete ingestion as complete.
 - Consider licensing and repository access restrictions before offering persistent storage or public sharing.
 
-## 13. How to position the project for Jitera
 
-RepoMind AI is being developed as an independent project to demonstrate practical thinking about AI-assisted software engineering.
-
-The relevant story is not “I built a clone of Jitera.” The story is:
-
-“I was interested in the challenge of helping AI systems work with real software context, so I built a focused prototype that ingests GitHub repositories, structures codebase information, and aims to provide evidence-backed engineering assistance.”
-
-When sharing with Kota Taguchi:
-
-- Be transparent that it is an independent prototype.
-- Share only capabilities that actually work.
-- Link the live demo and GitHub repository when available.
-- Keep the message concise and respectful.
-- Explain one interesting engineering decision, such as separating language-agnostic ingestion from language-aware parsing.
-- Do not imply endorsement, affiliation, or access to Jitera's internal systems.
-
-The project should be useful and technically sound even if it does not lead to an interview.
-
-## 14. Working agreement for future development sessions
+## 13. Working agreement for future development sessions
 
 When continuing this project in a new conversation:
 
@@ -608,7 +590,7 @@ When continuing this project in a new conversation:
 9. Clearly distinguish implemented, tested, planned, and experimental features.
 10. Do not move to the next milestone until the current one has a meaningful test.
 
-### Context prompt for a new ChatGPT conversation
+
 
 If this project is continued in a new chat, upload this file and use:
 
